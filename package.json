@@ -1,0 +1,41 @@
+{
+  "name": "zreq",
+  "version": "1.0.0",
+  "description": "A tiny, zero-dependency HTTP client for your terminal. with saved requests, environments and benchmarking built in.",
+  "type": "module",
+  "bin": {
+    "zreq": "bin/zreq.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "keywords": [
+    "http",
+    "cli",
+    "curl",
+    "httpie",
+    "api",
+    "rest",
+    "client",
+    "benchmark",
+    "terminal",
+    "developer-tools"
+  ],
+  "author": "Zap (https://github.com/iamyakay)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iamyakay/zreq.git"
+  },
+  "bugs": {
+    "url": "https://github.com/iamyakay/zreq/issues"
+  },
+  "homepage": "https://github.com/iamyakay/zreq#readme"
+}
