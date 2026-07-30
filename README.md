@@ -4,16 +4,12 @@ A tiny HTTP client for your terminal. Zero dependencies, instant startup, and th
 
 Think of it as curl with good defaults, or httpie without the Python install.
 
-```
-$ zreq get api.github.com/repos/nodejs/node
-HTTP 200  184ms  6.1 KB
-{
-  "name": "node",
-  "full_name": "nodejs/node",
-  "stargazers_count": 109000,
-  ...
-}
-```
+[![CI](https://github.com/iamyakay/zreq/actions/workflows/ci.yml/badge.svg)](https://github.com/iamyakay/zreq/actions)
+[![npm](https://img.shields.io/npm/v/zreq)](https://www.npmjs.com/package/zreq)
+[![node](https://img.shields.io/node/v/zreq)](https://nodejs.org)
+[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
+![zreq demo](assets/demo.svg)
 
 ## Why
 
@@ -28,6 +24,12 @@ HTTP 200  184ms  6.1 KB
 
 ```bash
 npm install -g zreq
+```
+
+Or straight from GitHub:
+
+```bash
+npm install -g github:iamyakay/zreq
 ```
 
 Needs Node 18.17 or newer. That's it.
